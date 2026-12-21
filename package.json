@@ -10,7 +10,7 @@
   "types": "index.d.ts",
   "scripts": {
     "lint": "standard",
-    "test": "npm run lint",
+    "test": "npm run lint && node test-update.js",
     "update": "node update.js > index.js"
   },
   "repository": {
